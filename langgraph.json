@@ -1,0 +1,7 @@
+{
+  "graphs": {
+    "medical_workflow": "./backend/app/graph.py:graph"
+  },
+  "env": ".env",
+  "dependencies": ["./backend"]
+}
